@@ -35,6 +35,7 @@ A curated list of awesome aiogram templates, libraries, open-source bots and res
 * [aiogram-scenario](https://github.com/Abstract-X/aiogram-scenario) - FSM implementation.
 * [tg-codegen](https://github.com/aiogram/tg-codegen) - a code generator for aiogram 3.x with parser of Telegram Bot API docs.
 * [aiogram-forms](https://github.com/13g10n/aiogram-forms) - a forms framework for aiogram 3.x for user input processing.
+* [toptl-aiogram](https://github.com/top-tl/aiogram) - Plugin for TOP.TL, the Telegram directory. Auto-posts bot stats and enables vote-gating middleware.
 
 ## Bots
  
